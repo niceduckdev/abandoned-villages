@@ -1,0 +1,21 @@
+{
+	"schemaVersion": 1,
+	"id": "abandoned-villages",
+	"version": "${version}",
+	"name": "abandoned-villages",
+	"description": "Only allows abandoned villages to spawn in your world.",
+	"authors": [
+		"niceduckdev"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/abandoned-villages/icon.png",
+	"environment": "*",
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3"
+	}
+}
